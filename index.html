@@ -1,1 +1,36 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desvie!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+        <h1>🚀 Desvie!</h1>
+
+        <div class="info">
+            <span>Pontos: <strong id="score">0</strong></span>
+            <span>Vidas: <strong id="lives">3</strong></span>
+        </div>
+
+        <canvas id="gameCanvas" width="500" height="600"></canvas>
+
+        <div id="gameOver" class="game-over">
+            <h2>💥 Game Over!</h2>
+            <p>Sua pontuação: <strong id="finalScore">0</strong></p>
+            <button onclick="restartGame()">Jogar novamente</button>
+        </div>
+
+        <p class="controls">
+            ⬅️ A / D ➡️ para mover
+        </p>
+    </div>
+
+    <script src="posts.js"></script>
+</body>
+</html>
